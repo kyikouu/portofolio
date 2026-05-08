@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <h1>Nama Mahasiswa</h1>
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section id="hero">
+        <h2>Selamat Datang di Portofolio Saya</h2>
+        <p>Web Developer | Mobile Enthusiast</p>
+        <img src="putra.jpeg" alt="Foto Profil Saya">
+    </section>
+
+    <section id="about">
+        <h2>Tentang Saya</h2>
+        <p>Saya adalah mahasiswa Teknik Informatika yang ingin mendalami web development, 
+        Saya senang belajar lewat praktik langsung daripada mendengar teori.</p>
+        <p>Saya suka ngulik hal baru, terutama di desain tampilan website, 
+        tetapi saya lebih suka mengisi waktu luang dengan bermain game.</p>
+        <p>Masih dalam proses belajar, jangan di judge nyak</p>
+    </section>
+
+    <section id="education">
+        <h2>Riwayat Pendidikan</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Tahun</th>
+                    <th>Institusi</th>
+                    <th>Jurusan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2024-Sekarang</td>
+                    <td>UNIVERSITAS ISLAM RIAU</td>
+                    <td>Teknik Informatika</td>
+                </tr>
+                <tr>
+                    <td>2022-2024</td>
+                    <td>SMA IT IMAM SYAFI'I</td>
+                    <td>IPA</td>
+                </tr>
+                <tr>
+                    <td>2018-2022</td>
+                    <td>SMP IT IMAM SYAFI'I</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>2012-2018</td>
+                    <td>SD IT AT-TAQWA</td>
+                    <td>-</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="contact">
+        <h2>Hubungi Saya</h2>
+
+        <form action="" method="POST">
+            <div>
+                <label for="name">Nama Lengkap:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+            </div>
+
+            <div>
+                <label for="message">Pesan:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <script>
+const elements = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = 1;
+      entry.target.style.transform = "translateY(0)";
+    }
+  });
+});
+
+elements.forEach(el => {
+  el.style.opacity = 0;
+  el.style.transform = "translateY(30px)";
+  el.style.transition = "all 0.6s ease";
+  observer.observe(el);
+});
+</script>
+
+</main>
+
+<footer>
+    <p>&copy; 2024 Nama Mahasiswa. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
